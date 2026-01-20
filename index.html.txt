@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Primera Página</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Bienvenido a mi sitio web</h1>
+  </header>
+  <main>
+    <p>Este es mi primer proyecto web desde cero.</p>
+    <button onclick="alert('¡Gracias por visitar!')">Haz clic aquí</button>
+  </main>
+  <footer>
+    <p>© 2026 Felix</p>
+  </footer>
+</body>
+</html>
